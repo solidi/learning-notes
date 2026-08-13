@@ -4,7 +4,7 @@ This document explains the *what* and *why* behind [mentoring/shared-links.md](.
 
 ## Summary
 
-`shared-links.md` is a curated, topically-organized bookmark library of essays, tools, books, and reference material about software engineering, engineering management, and professional craft. It is not prose — it is a categorized list of external links grouped under ~60 headings (Discipline, Testing, Git, Engineering Management, Product Management, Versioning, Career Growth, Security, and many more).
+`shared-links.md` is a curated, topically organized bookmark library of essays, tools, books, and reference material about software engineering, engineering management, and professional craft. It is not prose — it is a categorized list of external links grouped under ~60 headings (Discipline, Testing, Git, Engineering Management, Product Management, Versioning, Career Growth, Security, and many more).
 
 The collection reflects the perspective of an experienced engineer who has moved into (or mentors toward) leadership. It blends deep technical references (Bash pitfalls, CORS, regex tools, testing pyramids) with people-and-process material (1:1s, remote management, onboarding culture decks, career frameworks) and a notably large, almost playful "Versioning" section that shows a taste for the culture and folklore of the craft, not just its mechanics.
 
