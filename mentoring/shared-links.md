@@ -177,6 +177,7 @@
 1. [Writing, Briefly](http://www.paulgraham.com/writing44.html)
 1. [How to Write in Plain English](http://www.plainenglish.co.uk/how-to-write-in-plain-english.html)
 1. [Writing for Engineers](https://www.heinrichhartmann.com/posts/writing/)
+1. [Blogging Can Just Be Stating The Obvious](https://blog.jim-nielsen.com/2026/blogging-stating-the-obvious/)
 
 ## Remote
 1. [No Hello](https://www.nohello.com/)
