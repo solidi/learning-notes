@@ -188,6 +188,7 @@
 ## System Design
 1. [Scaling Cube](https://akfpartners.com/growth-blog/scale-cube)
 1. [Istio](https://istio.io/)
+1. [Conway's Law: 'Every company ships its org chart.'](https://news.ycombinator.com/item?id=51032130)
 
 ## Monitoring
 1. [The Four Golden Signals](https://landing.google.com/sre/sre-book/chapters/monitoring-distributed-systems/)
