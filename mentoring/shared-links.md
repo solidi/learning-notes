@@ -277,3 +277,6 @@
 
 ## Feature Flags
 1. [It's OK to hardcode feature flags](https://code.mendhak.com/hardcode-feature-flags/)
+
+## AI
+1. ["Goodbye, World!" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
